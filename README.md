@@ -1,16 +1,32 @@
-## Hi there 👋
+# Good evening, I'm Lance-Garrison12 ⚡
 
-<!--
-**Lance-Garrison12/Lance-Garrison12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Getting better at Java
 
-Here are some ideas to get you started:
+I'm a freelance developer. Shipping things that work. Writing from Halifax, NS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Learning English
+
+## A few things about me
+
+- 📍 Based in Halifax, NS
+- 🎯 Interested in databases and distributed systems
+
+## Currently
+
+- 📚 Learning Kotlin and Julia
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring distributed systems
+
+## Fun fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+## Toolbox
+
+- `Haskell`
+- `Swift`
+- `C`
+- `PHP`
+- `Kotlin & Android`
